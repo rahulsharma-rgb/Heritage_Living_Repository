@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+.qm-root {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f3f4f6;
+  padding: 2rem;
+  min-height: 100vh;
+  color: #111;
+}
+
+/* ── Header ── */
+.qm-header     { margin-bottom: 1.75rem; }
+.qm-header-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.qm-title      { font-size: 24px; font-weight: 700; margin: 0 0 4px; color: #111; }
+.qm-sub        { font-size: 13px; color: #777; margin: 0; }
+
+.qm-existing-badge {
+  font-size: 12px; font-weight: 600;
+  color: #d97706; background: #fffbeb;
+  border: 1px solid #fde68a;
+  padding: 5px 12px; border-radius: 20px;
+  white-space: nowrap; flex-shrink: 0;
+}
+
+/* ── Completion Bar ── */
+.qm-completion {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 1.75rem;
+}
+.qm-comp-lbl { font-size: 13px; color: #777; white-space: nowrap; }
+.qm-comp-bar-wrap {
+  flex: 1; height: 8px; background: #e5e7eb; border-radius: 99px; overflow: hidden;
+}
+.qm-comp-bar {
+  height: 100%; background: #d97706; border-radius: 99px; transition: width 0.4s ease;
+}
+.qm-comp-pct { font-size: 13px; font-weight: 600; color: #374151; min-width: 34px; text-align: right; }
+
+/* ── Cards ── */
+.qm-card {
+  background: #fff; border: 1px solid #e5e7eb;
+  border-radius: 14px; padding: 1.5rem 1.75rem; margin-bottom: 1rem;
+}
+.qm-card-last { margin-bottom: 0; }
+
+.qm-card-head {
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 1.25rem; padding-bottom: 14px; border-bottom: 1px solid #f3f4f6;
+}
+
+.qm-card-icon {
+  width: 32px; height: 32px; border-radius: 8px;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+
+.ic-blue   { background: #eff6ff; color: #2563eb; }
+.ic-amber  { background: #fffbeb; color: #d97706; }
+.ic-green  { background: #f0fdf4; color: #16a34a; }
+
+.qm-card-ttl { font-size: 15px; font-weight: 600; color: #111; }
+.qm-card-sub { font-size: 12px; color: #888; margin-top: 2px; }
+
+/* ── Grid ── */
+.qm-grid   { display: grid; gap: 14px; }
+.qm-grid-2 { grid-template-columns: 1fr 1fr; }
+
+/* ── Fields ── */
+.qm-field { display: flex; flex-direction: column; gap: 6px; }
+
+.qm-lbl {
+  font-size: 11px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.06em; color: #555;
+}
+
+/* ── Input ── */
+.qm-input {
+  width: 100%; background: #fff; border: 1px solid #d1d5db;
+  border-radius: 8px; padding: 10px 12px; font-size: 14px;
+  font-family: inherit; color: #111;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  resize: none; -webkit-appearance: none; appearance: none;
+}
+.qm-input:focus {
+  outline: none; border-color: #d97706;
+  box-shadow: 0 0 0 3px rgba(217,119,6,0.12);
+}
+.qm-input::placeholder { color: #9ca3af; }
+.qm-textarea { min-height: 96px; line-height: 1.6; }
+
+/* ── Amount field ── */
+.qm-amount-wrap {
+  display: flex; align-items: center;
+  border: 1px solid #d1d5db; border-radius: 8px; overflow: hidden;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.qm-amount-wrap:focus-within {
+  border-color: #d97706; box-shadow: 0 0 0 3px rgba(217,119,6,0.12);
+}
+.qm-currency {
+  padding: 10px 12px; background: #f9fafb;
+  border-right: 1px solid #d1d5db; font-size: 14px;
+  font-weight: 600; color: #6b7280; flex-shrink: 0;
+}
+.qm-amount-input {
+  border: none !important; box-shadow: none !important;
+  border-radius: 0 !important; flex: 1;
+}
+.qm-amount-input:focus { outline: none; }
+
+/* ── Chips ── */
+.qm-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.qm-chip {
+  padding: 6px 14px; border-radius: 99px; font-size: 13px; font-weight: 500;
+  border: 1px solid #d1d5db; background: #fff; color: #555;
+  cursor: pointer; transition: all 0.15s; user-select: none;
+}
+.qm-chip:hover { border-color: #9ca3af; color: #111; background: #f9fafb; }
+.qm-chip.on    { background: #fffbeb; border-color: #d97706; color: #d97706; font-weight: 600; }
+
+/* ── Footer ── */
+.qm-footer {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 14px 1.75rem; background: #fff;
+  border: 1px solid #e5e7eb; border-top: none;
+  border-bottom-left-radius: 14px; border-bottom-right-radius: 14px;
+  margin-top: -1px;
+}
+.qm-footer-left  { display: flex; align-items: center; }
+.qm-footer-right { display: flex; gap: 8px; }
+.qm-footer-hint  { font-size: 13px; color: #9ca3af; }
+
+.qm-saved-pill {
+  font-size: 13px; font-weight: 500; color: #16a34a;
+  background: #f0fdf4; border: 1px solid #bbf7d0;
+  padding: 6px 14px; border-radius: 20px;
+  display: flex; align-items: center; gap: 6px;
+}
+
+/* ── Buttons ── */
+.qm-btn {
+  padding: 10px 20px; border-radius: 8px; border: 1px solid #d1d5db;
+  background: #fff; font-size: 13px; font-weight: 500; font-family: inherit;
+  color: #374151; cursor: pointer; transition: background 0.15s;
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.qm-btn:hover    { background: #f9fafb; }
+.qm-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.qm-btn-primary {
+  background: #d97706; color: #fff; border-color: #d97706;
+  box-shadow: 0 2px 8px rgba(217,119,6,0.25);
+}
+.qm-btn-primary:hover:not(:disabled) {
+  background: #b45309; box-shadow: 0 4px 12px rgba(217,119,6,0.35);
+}
+
+/* ── Loader ── */
+.qm-loader {
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; padding: 80px 20px; gap: 16px; color: #888; font-size: 13px;
+}
+.qm-spinner {
+  width: 24px; height: 24px; border: 2px solid #e5e7eb;
+  border-top-color: #d97706; border-radius: 50%;
+  animation: qm-spin 0.7s linear infinite;
+}
+@keyframes qm-spin { to { transform: rotate(360deg); } }
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .qm-root   { padding: 1rem; }
+  .qm-card   { padding: 1.25rem; }
+  .qm-footer { padding: 12px 1.25rem; }
+  .qm-grid-2 { grid-template-columns: 1fr; }
+  .qm-title  { font-size: 20px; }
+}
+
+.qm-wo-badge {
+  font-size: 12px; font-weight: 600;
+  color: #16a34a; background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  padding: 5px 12px; border-radius: 20px;
+  white-space: nowrap; flex-shrink: 0;
+}
+
+.qm-chip-approved.on {
+  background: #f0fdf4; border-color: #16a34a; color: #16a34a;
+}
+
+.qm-wo-hint {
+  font-size: 12px; color: #16a34a;
+  background: #f0fdf4; border: 1px solid #bbf7d0;
+  border-radius: 6px; padding: 6px 10px; margin-top: 8px;
+}
